@@ -62,6 +62,7 @@ Tools that **create** the signals AI systems need to discover and recommend your
 | **Pepper** | Enterprise GEO Platform — Brand Visibility Tracking, Domain Coverage Analysis, continuous Prompt Monitoring, agentic workflows for AI-specific content creation. Launched July 24, 2026 based on 250 enterprise pilot clients (formerly Pepper Content) | SaaS | [peppercontent.io](https://peppercontent.io) |
 | **PageMind** | E-Commerce AEO automation — optimizes product data and content for discoverability in AI search engines (ChatGPT, Gemini). €1.2M funding (Jul 2026) | SaaS | [pagemind.ai](https://pagemind.ai) |
 | **Salestrics** | AI-native revenue workspace — unified Momentum CRM, Mail, Resolve support desk, AI Application Studio, PraiseEngine. Global launch Aug 3, 2026. AI discovery features for revenue operations and AI engine visibility | SaaS | [salestrics.com](https://salestrics.com) |
+| **Akii SEO & AI Search Optimizer** | Claude Code plugin for technical SEO and AI-search audits, crawler access checks, and structured data generation | Open Source (MIT) | [GitHub](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) |
 
 ## AI Visibility Monitoring
 
