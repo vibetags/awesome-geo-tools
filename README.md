@@ -549,6 +549,10 @@ The major AI search platforms to optimize for:
 
 ---
 
+### Practical Measurement Resource
+
+- [Rovae AI referral tracking setup and source checker](https://www.rovae.in/resources/ai-referral-tracking-setup) — Free public guide and browser checker for narrow GA4 AI-source rules, QA separation and attribution limitations.
+
 ## Market Context (Late Oct 2026)
 
 - **ChatGPT Citation Shift & Reddit De-amplification (Aug/Sep 2026):** Promptwatch and Petra Labs (Sami Akkawi) measured an **86% drop in Reddit citations in ChatGPT Search** (from 3.83% to 0.52%) as OpenAI shifted towards **direct-to-site retrieval** with a **46x increase in `site:` domain-scoping queries**, strongly favoring verified brand domains, Schema.org entity graphs, and structured `llms.txt V2` over user forums
